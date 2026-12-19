@@ -31,7 +31,7 @@ Predicting insurance charges from age, sex, BMI, children, smoker status and reg
 
 - `01_Multiple_Linear_Regression.ipynb`: Multiple Linear Regression (model 1)
 - `02_SVR_Models.ipynb`: SVR models (the last model run is shown; all results are in the table above)
-- `03_Decision_Tree_Models.ipynb`: Decision Tree models (9 to 11)
-- `04_Random_Forest_Models.ipynb`: Random Forest models (12 to 16)
+- `03_Decision_Tree_Models.ipynb`: Decision Tree models (the last model run is shown; all results are in the table above)
+- `04_Random_Forest_Models.ipynb`: Random Forest models, including the final model 15 (the other models are in the table above)
 - `Regression_Assignment_06_Insurance_Charges.pdf`: final document
 - `.sav` files: the saved models
